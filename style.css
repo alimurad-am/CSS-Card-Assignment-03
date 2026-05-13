@@ -6,7 +6,7 @@
 .container{
     background-color: lightgray;
    width: 400px;
-   height: 450px;
+   height: 490px;
    border-radius: 15px;
    justify-content: center;
    align-items: center;
@@ -42,7 +42,7 @@ h2{
 }
 .description{
 overflow-y: scroll;
-height: 120px;
+height: 150px;
 /* margin-top: 20px; */
 font-size: 20px;
 padding: 20px;
