@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    /* box-sizing: border-box; */
+}
+.container{
+    background-color: lightgray;
+   width: 400px;
+   height: 490px;
+   border-radius: 15px;
+   justify-content: center;
+   align-items: center;
+  display: flex;
+  flex-direction: column;
+
+
+   
+   border: 18px solid transparent;
+
+   border-image: url(border-image.png) 22 round;
+   padding: 5px;
+   margin: auto;
+  
+   
+   
+
+}
+
+   
+   
+img{
+    width: 350px;
+    height: 175px;
+    padding: 5px;
+    
+}
+h2{
+    text-align: center;
+    font-size: 25px;
+    margin-top: 20px;
+    
+}
+.description{
+overflow-y: scroll;
+height: 150px;
+/* margin-top: 20px; */
+font-size: 20px;
+padding: 20px;
+
+}
+.price{
+margin-top: 15px;
+display: block;
+font-size: 20px;
+justify-content: start;
+align-items: start;
+
+}
